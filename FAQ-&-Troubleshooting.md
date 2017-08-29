@@ -10,7 +10,7 @@
 * Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices (especially with custom shells).
 
 ### Can’t add custom icon, error with archive?
-* Resolution: use Windows instead of Mac OS, because Mac OS adds hidden files and creates incorrect new archive. I would recommend you to use Total Commander for this job.
+* Resolution: use Windows instead of Mac OS, because Mac OS adds hidden files and creates incorrect new archive. I would recommend you to use Total Commander for this task. Please refer to plugin manual for more details.
 
 ### Issues with displaying?
 * Please note, that custom shells (like MUI, ZUI) may display notifications not as they should be displayed on clean Android.
