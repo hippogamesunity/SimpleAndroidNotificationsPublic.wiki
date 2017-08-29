@@ -15,6 +15,3 @@
 ### Issues with displaying?
 * Please note, that custom shells (like MUI, ZUI) may display notifications not as they should be displayed on clean Android.
 
-### Will notifications work after device reboot?
-* Basically Android erases all local notifications on reboot (as they are scheduled alarms). Paid plugin version recreates all scheduled notifications after reboot, that’s why it requires android.permission.RECEIVE_BOOT_COMPLETED permission.
-
