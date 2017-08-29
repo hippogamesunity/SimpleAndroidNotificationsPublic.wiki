@@ -1,16 +1,3 @@
-### What is the difference between free and paid version?
-* Device reboot support
-* Cancellation of already displayed notifications
-* Repeated notifications
-* Multiline support (API 16+)
-* Grouped notifications (API 23+)
-* 20 general preloaded icons
-* Notification execute mode
-* Advanced notification id management
-* Custom icons
-* Custom vibration
-* Custom lights
-
 ### How to add custom icons?
 * This feature is only available in paid plugin version. Please refer to plugin manual.
 
