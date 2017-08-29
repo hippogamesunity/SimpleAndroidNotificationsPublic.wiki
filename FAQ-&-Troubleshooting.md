@@ -7,7 +7,7 @@
 `private const string MainActivityClassName = "com.unity3d.player.UnityPlayerActivity";`
 
 ### Notifications are still not working?
-* Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices.
+* Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices (especially with custom shells).
 
 ### Can’t add custom icon, error with archive?
 * Resolution: use Windows instead of Mac OS, because Mac OS adds hidden files and creates incorrect new archive. I would recommend you to use Total Commander for this job.
