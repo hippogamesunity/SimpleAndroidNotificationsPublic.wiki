@@ -11,12 +11,6 @@
 * Custom vibration
 * Custom lights
 
-### Can I use free plugin in my commercial project?
-* Sure, you can!
-
-### Can I buy plugin source java-code?
-* Please email me, it depends on the project you are working on
-
 ### Will notifications work after device reboot?
 * Basically Android erases all local notifications on reboot (as they are scheduled alarms). Paid plugin version recreates all scheduled notifications after reboot, that’s why it requires android.permission.RECEIVE_BOOT_COMPLETED permission.
 
@@ -28,3 +22,9 @@
 > if (targetTime < DateTime.Now) targetTime = targetTime.AddDays(1);
 
 > var timeLeft = targetTime - DateTime.Now;
+
+### Can I use free plugin in my commercial project?
+* Sure, you can!
+
+### Can I buy plugin source java-code?
+* Please email me, it depends on the project you are working on
