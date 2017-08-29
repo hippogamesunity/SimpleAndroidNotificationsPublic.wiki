@@ -16,3 +16,14 @@
 
 ### Will notifications work after device reboot?
 * Basically Android erases all local notifications on reboot (as they are scheduled alarms). Paid plugin version recreates all scheduled notifications after reboot, that’s why it requires android.permission.RECEIVE_BOOT_COMPLETED permission.
+
+### How to schedule repeat notification every day 18:00 o'clock?
+
+`var targetTime = new DateTime(DateTime.Now.Year, DateTime.Now.Month, DateTime.Now.Day, 18, 0, 0);`
+
+`if (targetTime < DateTime.Now)`
+`{`
+	`targetTime = targetTime.AddDays(1);`
+`}`
+
+`var timeLeft = targetTime - DateTime.Now;`
