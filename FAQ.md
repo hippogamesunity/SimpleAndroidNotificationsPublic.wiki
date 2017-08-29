@@ -27,4 +27,4 @@
 * Sure, you can!
 
 ### Can I buy plugin source java-code?
-* Please email me, it depends on the project you are working on
+* Please email me, it depends on the project you are working on.
