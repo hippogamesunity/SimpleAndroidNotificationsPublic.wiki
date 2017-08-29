@@ -15,3 +15,8 @@
 ### Issues with displaying?
 * Please note, that custom shells (like MUI, ZUI) may display notifications not as they should be displayed on clean Android.
 
+### This FAQ didn't help me =(
+* Email me to hippogamesunity@gmail.com, I will definitely help you!
+
+### I found a bug!
+* Please report in here: https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/issues
