@@ -18,6 +18,7 @@
 * Basically Android erases all local notifications on reboot (as they are scheduled alarms). Paid plugin version recreates all scheduled notifications after reboot, that’s why it requires android.permission.RECEIVE_BOOT_COMPLETED permission.
 
 ### How to schedule repeat notification every day 18:00 o'clock?
+* First you'll need to calculate the delay to the nearest event. Pass this value to _NotificationParams.Delay_ parameter. Then set _NotificationParams.Repeat=true_ and _NotificationParams.RepeatInterval=TimeSpan.FromDays(1)_
 
 `var targetTime = new DateTime(DateTime.Now.Year, DateTime.Now.Month, DateTime.Now.Day, 18, 0, 0);`
 
