@@ -23,6 +23,9 @@
 
 > var timeLeft = targetTime - DateTime.Now;
 
+### Could you please add iOS support?
+* Actually there is no need in this feature as iOS notifications work out of the box in Unity. You probably need to write a wrapper that works both with Android and iOS notifications.
+
 ### Can I use free plugin in my commercial project?
 * Sure, you can!
 
