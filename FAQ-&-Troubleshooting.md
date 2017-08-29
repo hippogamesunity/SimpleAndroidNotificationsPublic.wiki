@@ -2,7 +2,7 @@
 * It’s very important to check if the problem relates either to my plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 
 ### Your app does not launch on clicking the notification?
-* Seems that you need to check Unity activity name in your app manifest (Plugins/Android/AndroidManifest.xml). It must be UnityPlayerActivity. If you define another activity name (i.e. UnityPlayerNativeActivity), you must change this constant from NotificationManager:
+* Seems that you need to check Unity activity name in your app manifest (Plugins/Android/AndroidManifest.xml). It must be UnityPlayerActivity. If you define another activity name (i.e. UnityPlayerNativeActivity that is obsolete), you must change this constant from NotificationManager:
 private const string MainActivityClassName = "com.unity3d.player.UnityPlayerActivity";
 
 ### Notifications are still not working?
