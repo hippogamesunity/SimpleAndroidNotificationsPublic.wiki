@@ -1,7 +1,4 @@
-### * Notifications not showing?
-### * Merging manifest conflicts?
-### * Unexpected behavior?
-### * Unable to open/restore your app when tap on the notification?
+### * Common problems: notifications not showing, manifest conflicts, unexpected behavior, app not launching from notification
 
 Resolution: it’s very important to check if the problem is in the plugin or in your project setup. Please refer to clean setup and make sure it works first.
 
