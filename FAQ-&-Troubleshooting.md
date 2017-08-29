@@ -1,4 +1,4 @@
-### Common problems: notifications not showing, manifest conflicts, unexpected behavior, app not launching from notification
+### Common problems: notification not showing, manifest conflicts, unexpected behavior, app not launching from notification
 * It’s very important to check if the problem relates to plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 
 ### Your app does not launch on clicking the notification?
