@@ -19,4 +19,4 @@
 * Email me to hippogamesunity@gmail.com, I will definitely help you!
 
 ### I found a bug!
-* Please report in here: https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/issues
+* Please report it: https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/issues
