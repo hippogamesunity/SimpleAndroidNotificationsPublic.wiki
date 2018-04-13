@@ -22,5 +22,5 @@
 ### This FAQ didn't help me =(
 * Feel free to email me to hippogamesunity@gmail.com, I will definitely help you!
 
-### I found a bug!
+### I've found a bug!
 * Please report it: https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/issues
