@@ -2,12 +2,6 @@
 * It’s very important to check if the problem relates either to my plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 * You can also try to set code Minimizer to None from Build Settings.
 
-### Can't change notification settings on Android 8 and later (sound, vibration, lighting)
-> Notes: in Android API 26 (Oreo) notification sounds are moved to channels. After a new channel is
-> created, it will be displayed in the app’s notification settings. All channel settings (including custom
-> sound) should be defined while creating a new channel. There is no way to change channel’s settings
-> (including custom sound), except reinstalling the app. (https://developer.android.com/training/notify-user/channels)
-
 ### Your app does not launch on clicking the notification?
 * Seems that you need to check Unity activity name in your app manifest (Plugins/Android/AndroidManifest.xml). It must be UnityPlayerActivity. If you define another activity name (i.e. UnityPlayerNativeActivity that is obsolete), you must change this constant from NotificationManager:
 
@@ -15,6 +9,12 @@
 
 ### Notifications are still not working?
 * Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices (especially with custom shells).
+
+### Can't change notification settings on Android 8 and later (sound, vibration, lighting)
+> Notes: in Android API 26 (Oreo) notification sounds are moved to channels. After a new channel is
+> created, it will be displayed in the app’s notification settings. All channel settings (including custom
+> sound) should be defined while creating a new channel. There is no way to change channel’s settings
+> (including custom sound), except reinstalling the app. (https://developer.android.com/training/notify-user/channels)
 
 ### Building with Gradle minimizer
 * Add this to proguard-user file:
