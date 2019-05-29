@@ -3,7 +3,7 @@
 * Update Unity to the latest version (although all Unity versions are supported starting from Unity 5).
 * Create a new empty project in Unity.
 * Download and import the latest asset version from the **Asset Store**.
-* Build demo scene as SimpleAndroidNotifications.apk and install it on your device
+* Build demo scene as **SimpleAndroidNotifications.apk** and install it on your device
 * Open **Applications** from **System Settings**, make sure that notifications are enabled for **Simple Android Notifications** app.
 * Open **Energy Saving** settings (depends on the device) and make sure that **Energy Saving** is disabled.
 * Run **Simple Android Notifications** app
