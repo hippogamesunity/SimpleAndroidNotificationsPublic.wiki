@@ -1,7 +1,7 @@
 ### How to add custom icons and sounds?
 * Those features are only available in paid plugin version. Please refer to plugin manual.
 
-### How to add red notification counter under the app icon?
+### How to add red notification counters under the app icon?
 * This feature depends on your phone. For example, MIUI 10 shows red notification counters but ZUI don't.
 
 ### Will notifications work after device reboot?
