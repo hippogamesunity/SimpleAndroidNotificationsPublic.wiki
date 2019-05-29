@@ -1,8 +1,8 @@
 ### How to add custom icons and sounds?
 * Those features are only available in paid plugin version. Please refer to plugin manual.
 
-### How to add red notification counters under the app icon?
-* This feature depends on your phone. For example, MIUI 10 shows red notification counters but ZUI don't. You can check this on App Settings under System Settings.
+### How to add red notification marks under the app icon?
+* This feature depends on your phone. For example, MIUI 10 shows red notification marks but ZUI don't. You can check it on App Settings under System Settings.
 
 ### Will notifications work after device reboot?
 * Basically Android erases all local notifications on reboot (as they are scheduled alarms). Paid plugin version recreates all scheduled notifications after reboot, that’s why it requires android.permission.RECEIVE_BOOT_COMPLETED permission.
