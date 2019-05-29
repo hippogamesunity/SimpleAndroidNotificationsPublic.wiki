@@ -1,4 +1,4 @@
-### Before you start troubleshooting (beleive me, these steps can save a lot of your and my time!)
+### Before you start troubleshooting (believe me, these steps can save a lot of your and my time!)
 * Update **Android SDK** to the latest version.
 * Update Unity to the latest version (although all Unity versions are supported starting from Unity 5).
 * Create a new empty project in Unity.
