@@ -1,3 +1,14 @@
+### Before you start troubleshooting
+* Update **Android SDK** to the latest version.
+* Update Unity to the latest version (although all Unity versions are supported starting from Unity 5).
+* Create a new empty project.
+* Download and import the latest asset version from the Asset Store.
+* Build demo scene as SimpleAndroidNotifications.apk and install it on your device
+* Open **Applications** from **System Settings**, make sure that notifications are enabled for **Simple Android Notifications** app.
+* Open **Energy Saving** settings (depends on the device) and make sure that **Energy Saving** is disabled.
+* Run **Simple Android Notifications** app
+* Press **Simple in 5s** button. If notification is shown - that's great!
+
 ### Common problems: notification not showing, manifest conflicts, unexpected behavior, app not launching from notification
 * It’s very important to check if the problem relates either to my plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 * You can also try to set code Minimizer to None from Build Settings.
