@@ -30,6 +30,8 @@
 
 Workaround: delete and create the channel again. Use _NotificationManager.GetNotificationChannelIds()_ and _NotificationManager.DeleteNotificationChannel(channelId)_.
 
+Moreover, custom UI like Xiaomi MIUI may override notifications behaviour. For example, all new notifications in Xiaomi Mi Pad are muted by default. You can't change it by deleting channels or by reinstalling the app. The only way is to ask user to change it manually. More info: https://www.reddit.com/r/Xiaomi/comments/906p09/notification_sounds_not_working_on_miui_10_8719/
+
 ### Building with Gradle minimizer
 * Add this to proguard-user file:
 >-keep class com.hippogames.simpleandroidnotifications.* { *; }
