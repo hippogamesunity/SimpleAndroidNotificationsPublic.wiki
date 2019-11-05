@@ -27,6 +27,7 @@
 > created, it will be displayed in the app’s notification settings. All channel settings (including custom
 > sound) should be defined while creating a new channel. There is no way to change channel’s settings
 > (including custom sound), except reinstalling the app. (https://developer.android.com/training/notify-user/channels)
+Workaround: delete and create the channel again. Use _NotificationManager.GetNotificationChannelIds()_ and _NotificationManager.DeleteNotificationChannel(channelId)_.
 
 ### Building with Gradle minimizer
 * Add this to proguard-user file:
