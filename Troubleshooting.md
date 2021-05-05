@@ -21,8 +21,7 @@
 
 ### Notifications are still not working?
 * Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices (especially with custom shells).
-`We have found that Huawei devices also put apps into a "force stop" state when the app is swiped away from the recent apps list. Can you check the following if you have either of these brand devices? App is closed on a Huawei or Xiaomi device due their custom Android tweaks.`
-`Huawei - Go to Settings > "Protected apps", check your app. Xiaomi - Make sure "Auto-start" property enabled for your app in the settings.`
+* We have found that Huawei devices also put apps into a "force stop" state when the app is swiped away from the recent apps list. Can you check the following if you have either of these brand devices? App is closed on a Huawei or Xiaomi device due their custom Android tweaks. Huawei - Go to Settings > "Protected apps", check your app. Xiaomi - Make sure "Auto-start" property enabled for your app in the settings.
 
 ### Can't change notification settings on Android 8 and later (sound, vibration, lighting)
 > Notes: in Android API 26 (Oreo) notification sounds are moved to channels. After a new channel is
