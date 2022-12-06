@@ -10,7 +10,7 @@
 * Press **Simple in 5s** button. If notification is shown - that's great!
 * If notification was not shown, the first thing I would recommend you is to try the steps on another device.
 
-### Common problems: notification not showing, manifest conflicts, unexpected behavior, app not launching from notification
+### Common problems: notifications are not showing, manifest conflicts, unexpected behavior, app not launching from notification
 * It’s very important to check if the problem relates either to my plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 * You can also try to set code Minimizer to None from Build Settings.
 * Some custom shells like MIUI can block notifications by aggressive memory management, check this article [How to fix MIUI push notifications](https://www.androidcentral.com/how-fix-miui-push-notifications).
