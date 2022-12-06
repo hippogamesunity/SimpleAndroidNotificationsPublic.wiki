@@ -6,7 +6,7 @@
 * Build demo scene as **SimpleAndroidNotifications.apk** and install it on your device.
 * Open **Applications** from **System Settings**, make sure that notifications are enabled for **Simple Android Notifications** app.
 * Open **Energy Saving** settings (depends on the device) and make sure that **Energy Saving** is disabled.
-* Run **Simple Android Notifications** app
+* Run **Simple Android Notifications** app.
 * Press **Simple in 5s** button. If notification is shown - that's great!
 * If notification was not shown, the first thing I would recommend you is to try the steps on another device.
 
