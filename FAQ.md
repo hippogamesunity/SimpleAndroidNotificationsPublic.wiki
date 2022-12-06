@@ -1,5 +1,5 @@
 ### What are my steps if do if something doesn't work?
-* Carefully read [Troubleshooting](https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/wiki/Troubleshooting)
+* Carefully read [Troubleshooting](https://github.com/hippogamesunity/SimpleAndroidNotificationsPublic/wiki/Troubleshooting) section.
 
 ### How to add custom icons and sounds?
 * Those features are only available in paid plugin version. Please refer to plugin manual.
