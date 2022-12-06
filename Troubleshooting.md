@@ -13,7 +13,7 @@
 ### Common problems: notifications are not showing, manifest conflicts, unexpected behavior, the app is not launching from notification
 * It’s very important to check if the problem relates either to my plugin or to your project setup. Please refer to clean setup to make sure that plugin works! Create new Unity project, then import plugin, build demo scene and test notifications on device.
 * You can also try to set code Minimizer to None from Build Settings (or refer **Building with Gradle minimizer** section).
-* Some custom shells like MIUI can block notifications by aggressive memory management, check this article [How to fix MIUI push notifications](https://www.androidcentral.com/how-fix-miui-push-notifications).
+* Some custom shells like MIUI can block notifications by aggressive memory management, check this article [How to fix MIUI push notifications](https://www.androidcentral.com/how-fix-miui-push-notifications) or similar for your manufacturer.
 
 ### Your app does not launch on clicking the notification?
 * Seems that you need to check Unity activity name in your app manifest (Plugins/Android/AndroidManifest.xml). It must be UnityPlayerActivity. If you define another activity name (i.e. UnityPlayerNativeActivity that is obsolete), you must change this constant from NotificationManager:
