@@ -22,6 +22,7 @@
 
 ### Notifications are still not working?
 * Resolution: make sure notifications are enabled in your app settings because notifications are disabled by default on some devices (especially with custom shells).
+* Android 13 requires "android.permission.POST_NOTIFICATIONS" to show notifications. You can only ask for this permission when you Target API Level >= 33. When your app targets lower SDK, OS asks for permission automatically, your app can't do that, best it can do is to open the settings page for itself.
 * Notifications can be blocked on Huawei, Xiaomi and other devices due to their aggressive memory management and custom Android tweaks. Huawei - Go to Settings > "Protected apps", check your app. Xiaomi - Make sure that "Auto-start" property is enabled for your app in power settings and activity control is disabled for your app.
 
 ### Can't change notification settings on Android 8 and later (sound, vibration, lighting)
